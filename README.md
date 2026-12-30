@@ -171,29 +171,19 @@ Next ideas in the queue: full-stack student utilities, REST APIs, and workflow a
      ============================================================ -->
 ### `04 / TECH STACK & ECOSYSTEM`
 
-```mermaid
-flowchart TB
-    ROOT["codedbymaul - Tech Ecosystem"]
-    ROOT --> BE["Backend and Data"]
-    ROOT --> FE["Frontend and UI"]
-    ROOT --> CS["CS Fundamentals"]
-    ROOT --> TL["Tools and Environment"]
-
-    BE --- BE1["PHP - Laravel - MySQL - Composer"]
-    FE --- FE1["HTML5 - CSS3 - JS - Tailwind - Alpine - Vite"]
-    CS --- CS1["C++ - Java - OOP - Algorithms"]
-    TL --- TL1["Git - GitHub - VS Code - XAMPP"]
-
-    classDef root fill:#0F3040,stroke:#8BE9FD,stroke-width:2px,color:#FFFFFF
-    classDef cat fill:#101820,stroke:#0891B2,stroke-width:2px,color:#8BE9FD
-    classDef item fill:#0B1220,stroke:#123F4D,stroke-width:1px,color:#E2E8F0
-
-    class ROOT root
-    class BE,FE,CS,TL cat
-    class BE1,FE1,CS1,TL1 item
+```text
+codedbymaul // Tech Ecosystem
+├── Backend & Data       ── PHP · Laravel · MySQL · Composer
+├── Frontend & UI        ── HTML5 · CSS3 · JavaScript · Tailwind CSS · Alpine.js · Vite
+├── CS Fundamentals      ── C++ · Java · OOP · Algorithms
+└── Tools & Environment  ── Git · GitHub · VS Code · Sublime Text · XAMPP
 ```
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Backend & Database**
 
 <p>
   <img src="https://img.shields.io/badge/PHP-Backend-777BB4?style=flat-square&labelColor=101820" alt="PHP" />
@@ -201,6 +191,12 @@ flowchart TB
   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&labelColor=101820" alt="MySQL" />
   <img src="https://img.shields.io/badge/Composer-Packages-885630?style=flat-square&labelColor=101820" alt="Composer" />
 </p>
+
+</td>
+<td width="50%" valign="top">
+
+**Frontend & UI**
+
 <p>
   <img src="https://img.shields.io/badge/HTML5-Markup-E34F26?style=flat-square&labelColor=101820" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&labelColor=101820" alt="CSS3" />
@@ -209,9 +205,25 @@ flowchart TB
   <img src="https://img.shields.io/badge/Alpine.js-Reactive-123F4D?style=flat-square&labelColor=101820" alt="Alpine.js" />
   <img src="https://img.shields.io/badge/Vite-Bundler-7C3AED?style=flat-square&labelColor=101820" alt="Vite" />
 </p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**CS Fundamentals**
+
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-Core_CS-00599C?style=flat-square&labelColor=101820" alt="C++" />
   <img src="https://img.shields.io/badge/Java-OOP-ED8B00?style=flat-square&labelColor=101820" alt="Java" />
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+**Tools & Environment**
+
+<p>
   <img src="https://img.shields.io/badge/Git-VCS-F05032?style=flat-square&labelColor=101820" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-Platform-334155?style=flat-square&labelColor=101820" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-Editor-0284C7?style=flat-square&labelColor=101820" alt="VS Code" />
@@ -219,7 +231,9 @@ flowchart TB
   <img src="https://img.shields.io/badge/XAMPP-Local_Dev-FB7A24?style=flat-square&labelColor=101820" alt="XAMPP" />
 </p>
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -228,22 +242,57 @@ flowchart TB
      ============================================================ -->
 ### `05 / MY JOURNEY`
 
-```mermaid
-flowchart LR
-    A["01 - SMK RPL"] --> B["02 - POLINDRA RPL"]
-    B --> C["03 - Full-Stack Laravel"]
-    C --> D["04 - Software Engineer"]
+<table>
+<tr>
+<td align="center" width="23%" valign="top">
 
-    classDef done fill:#101820,stroke:#123F4D,stroke-width:2px,color:#FFFFFF
-    classDef now fill:#0F3040,stroke:#8BE9FD,stroke-width:2px,color:#8BE9FD
-    classDef next fill:#0B1220,stroke:#0891B2,stroke-width:2px,stroke-dasharray:5 5,color:#CBD5E1
+<img src="https://img.shields.io/badge/01-DONE-16A34A?style=flat-square&labelColor=101820" alt="Step 01 Done" />
 
-    class A,B done
-    class C now
-    class D next
+<br />
+
+**SMK RPL**  
+<sub>First lines of code, web basics & logic</sub>
+
+</td>
+<td align="center" width="3%" valign="middle">→</td>
+<td align="center" width="23%" valign="top">
+
+<img src="https://img.shields.io/badge/02-ONGOING-0891B2?style=flat-square&labelColor=101820" alt="Step 02 Ongoing" />
+
+<br />
+
+**POLINDRA · RPL**  
+<sub>Algorithms, OOP & software engineering</sub>
+
+</td>
+<td align="center" width="3%" valign="middle">→</td>
+<td align="center" width="23%" valign="top">
+
+<img src="https://img.shields.io/badge/03-ACTIVE-0891B2?style=flat-square&labelColor=101820" alt="Step 03 Active" />
+
+<br />
+
+**Full-Stack Laravel**  
+<sub>Building & shipping apps like tuntas.id</sub>
+
+</td>
+<td align="center" width="3%" valign="middle">→</td>
+<td align="center" width="22%" valign="top">
+
+<img src="https://img.shields.io/badge/04-GOAL-475569?style=flat-square&labelColor=101820" alt="Step 04 Goal" />
+
+<br />
+
+**Software Engineer**  
+<sub>Clean architecture & real-world impact</sub>
+
+</td>
+</tr>
+</table>
+
+```text
+Current Chapter:  SMK RPL  ──>  POLINDRA (RPL) + Full-Stack Laravel  ──>  Software Engineer
 ```
-
----
 
 <!-- ============================================================
      06 / BEYOND CODE & PHILOSOPHY
