@@ -3,11 +3,11 @@
      ============================================================ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,50:0F3040,100:123F4D&text=ALIEF%20MAULANA&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Engineering%20Student%20%7C%20Laravel%20%26%20Full-Stack&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Alief Maulana Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,50:0F3040,100:123F4D&text=ALIEF%20MAULANA&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Engineering%20Student%20-%20Laravel%20and%20Full-Stack&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Alief Maulana Banner" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=8BE9FD¢er=true&vCenter=true&width=600&lines=Building+Clean+%26+Useful+Web+Apps;RPL+Student+%40+POLINDRA;Laravel+%E2%80%A2+PHP+%E2%80%A2+Tailwind+%E2%80%A2+Alpine.js;Creator+of+tuntas.id;Turning+Ideas+Into+Real+Code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=8BE9FD¢er=true&vCenter=true&width=600&lines=Building+Clean+and+Useful+Web+Apps;RPL+Student+%40+POLINDRA;Laravel+-+PHP+-+Tailwind+-+Alpine.js;Creator+of+tuntas.id;Turning+Ideas+Into+Real+Code" alt="Typing SVG" />
 
 <br /><br />
 
@@ -212,7 +212,7 @@ Next ideas in the queue: full-stack student utilities, REST APIs, and small work
 | **Backend & Database** | ![PHP](https://img.shields.io/badge/PHP-101820?style=flat-square&logo=php&logoColor=8892BF) ![Laravel](https://img.shields.io/badge/Laravel-101820?style=flat-square&logo=laravel&logoColor=FF2D20) ![MySQL](https://img.shields.io/badge/MySQL-101820?style=flat-square&logo=mysql&logoColor=4479A1) ![Composer](https://img.shields.io/badge/Composer-101820?style=flat-square&logo=composer&logoColor=E2E8F0) |
 | **Frontend & UI** | ![HTML5](https://img.shields.io/badge/HTML5-101820?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-101820?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-101820?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101820?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Alpine.js](https://img.shields.io/badge/Alpine.js-101820?style=flat-square&logo=alpinedotjs&logoColor=8BE9FD) ![Vite](https://img.shields.io/badge/Vite-101820?style=flat-square&logo=vite&logoColor=A78BFA) |
 | **CS Fundamentals** | ![C++](https://img.shields.io/badge/C++-101820?style=flat-square&logo=cplusplus&logoColor=00599C) ![Java](https://img.shields.io/badge/Java-101820?style=flat-square&logo=openjdk&logoColor=ED8B00) |
-| **Tools & Environment** | ![Git](https://img.shields.io/badge/Git-101820?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-101820?style=flat-square&logo=github&logoColor=FFFFFF) ![VS Code](https://img.shields.io/badge/VS_Code-101820?style=flat-square&logo=visualstudiocode&logoColor=38BDF8) ![XAMPP](https://img.shields.io/badge/XAMPP-101820?style=flat-square&logo=xampp&logoColor=FB7A24) |
+| **Tools & Environment** | ![Git](https://img.shields.io/badge/Git-101820?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-101820?style=flat-square&logo=github&logoColor=FFFFFF) ![VS Code](https://img.shields.io/badge/VS_Code-101820?style=flat-square) ![XAMPP](https://img.shields.io/badge/XAMPP-101820?style=flat-square&logo=xampp&logoColor=FB7A24) |
 
 </div>
 
@@ -348,12 +348,12 @@ Exploring traditional heritage, arts, and stories from the past.
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3400&pause=1200&color=8BE9FD¢er=true&vCenter=true&width=580&lines=while+(alive)+%7B+learn()+%26%26+build()+%26%26+improve()+%7D;Clean+code.+Real+impact.+Keep+shipping." alt="Closing Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3400&pause=1200&color=8BE9FD¢er=true&vCenter=true&width=580&lines=Keep+learning.+Keep+building.+Keep+shipping.;Clean+code.+Real+impact." alt="Closing Typing SVG" />
 
 <br />
 
 <!-- Tambahkan badge LinkedIn / Website portofolio di sini nanti jika sudah ada -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=115§ion=footer&color=0:123F4D,50:0F3040,100:0B1220&text=codedbymaul&fontSize=22&fontColor=FFFFFF&fontAlignY=66&desc=Thanks%20for%20stopping%20by!&descSize=12&descColor=8BE9FD&descAlignY=82" width="100%" alt="codedbymaul Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=115§ion=footer&color=0:123F4D,50:0F3040,100:0B1220&text=codedbymaul&fontSize=22&fontColor=FFFFFF&fontAlignY=66&desc=Thanks%20for%20stopping%20by&descSize=12&descColor=8BE9FD&descAlignY=82" width="100%" alt="codedbymaul Footer" />
 
 </div>
